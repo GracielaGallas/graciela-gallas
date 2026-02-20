@@ -46,7 +46,7 @@ During development, several behaviors were identified that deviate from standard
 
 A detailed breakdown of these findings, including risk assessments and observed versus expected behaviors, is available in the formal report:
 
-**[Technical Analysis: API Schema Inconsistencies](./src/test/documents/inconsistencies.pdf)**
+**[Technical Analysis: API Schema Inconsistencies](api_testing/src/test/documents/Inconsistencies.pdf)**
 
 ---
 
